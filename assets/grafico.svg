@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="356" viewBox="0 0 760 356" role="img">
+<rect width="760" height="356" fill="#030712"/>
+<text x="32" y="42" font-family="Georgia, serif" font-size="25" fill="#e0f2fe">ARA 126 · antes e depois da revisão</text>
+<text x="32" y="68" font-family="monospace" font-size="13" fill="#7dd3fc">Comunicado da biblioteca (texto fictício de demonstração)</text>
+<text x="32" y="88" font-family="monospace" font-size="13" fill="#7dd3fc">legibilidade +47.1 · clareza +67 · frases longas 2 → 0 · muletas 7 → 0</text>
+<text x="198" y="123" text-anchor="end" font-family="monospace" font-size="14" fill="#e0f2fe">legibilidade antes</text>
+<rect x="210" y="104" width="22" height="24" rx="6" fill="#0369a1"/>
+<text x="244" y="123" font-family="monospace" font-size="14" fill="#e0f2fe">5,5</text>
+<text x="198" y="165" text-anchor="end" font-family="monospace" font-size="14" fill="#e0f2fe">legibilidade depois</text>
+<rect x="210" y="146" width="210" height="24" rx="6" fill="#38bdf8"/>
+<text x="432" y="165" font-family="monospace" font-size="14" fill="#e0f2fe">52,6</text>
+<text x="198" y="207" text-anchor="end" font-family="monospace" font-size="14" fill="#e0f2fe">clareza antes</text>
+<rect x="210" y="188" width="36" height="24" rx="6" fill="#075985"/>
+<text x="258" y="207" font-family="monospace" font-size="14" fill="#e0f2fe">9</text>
+<text x="198" y="249" text-anchor="end" font-family="monospace" font-size="14" fill="#e0f2fe">clareza depois</text>
+<rect x="210" y="230" width="304" height="24" rx="6" fill="#7dd3fc"/>
+<text x="526" y="249" font-family="monospace" font-size="14" fill="#e0f2fe">76</text>
+<text x="32" y="308" font-family="monospace" font-size="13" fill="#7dd3fc">original: 106 palavras, 35,3 palavras/frase · revisado: 50 palavras, 10,0 palavras/frase</text>
+<text x="32" y="332" font-family="monospace" font-size="13" fill="#7dd3fc">heurística local determinística · offline · 127.0.0.1:1260</text>
+</svg>
